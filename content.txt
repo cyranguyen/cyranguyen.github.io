@@ -3,19 +3,24 @@
   HOW TO EDIT THIS FILE (this is the ONLY file you need to edit)
   ============================================================
   • Profile lines at the top:   key: value
-      highlight: lines show as big numbers under your name  →  highlight: NUMBER | label
+      highlight: big numbers under your name   →  highlight: NUMBER | label
   • Each project starts with:   ## Project name
-      then summary lines:       period / scope / problem / impact   (show: no  → hides the project)
-  • Each table row starts with: ### Category name
+      period:   dates shown on the project
+      scope:    your role, short (shown as a tag and in the overview)
+      impact:   ONE short line, shown in the overview list
+      metric:   big numbers beside the story (add 2–3)  →  metric: NUMBER | label
+      show: no  → hides the project
+  • Each story block starts with: ### Heading
       then text. Lines starting with "- " become bullets.
-  • Formatting:  **bold**    [[blue highlighted metric]]
+      A heading containing "learn" is styled as a quote.
+  • Formatting:  **bold**    [[blue highlighted text]]
   • To add a project: copy a whole "## ..." block, paste it, change the text. Order here = order on the site.
   • Save (Commit changes) → the website updates in about 1 minute.
 -->
 
 name: Nguyen Dao Kim Nga
 headline: Improvement PMO · Process Optimization | AI & Automation
-summary: Project lead who drives end-to-end rollouts across regional tech, local operations and BPO vendors, turning AI and process change into measurable gains in cost, quality and customer experience. Growing toward project management and business strategy.
+summary: I lead automation projects that start from the user's problem, not just the process. Next, I want to bring that hands-on delivery and user empathy to the commercial side, shaping business strategy at scale.
 email: nguyendaokimnga.work@gmail.com
 linkedin: https://www.linkedin.com/in/nguyendaokimnga/
 highlight: 450+ | agents moved onto new governance models
@@ -27,159 +32,134 @@ footer: Figures marked “projected” are forward-looking estimates; all others
 
 ## QA Auto Scoring Implementation
 period: 06/2025 – 05/2026
-scope: PMO – Roll-out plan management (initial setup to 60% grayscale)
-problem: Low early model accuracy (~50%), strong BPO skepticism, audit sampling capped at 2%.
-impact: [[95% model confidence]]; audit sample expanded [[15x]]; [[270+ agents]] under automated QA.
+scope: Local Project Lead · Regional initiative
+impact: Model confidence ~50% → 95%; audit coverage 15x
+metric: 95% | model confidence, up from ~50%
+metric: 15x | audit coverage
+metric: 270+ | agents on automated QA
 
-### Problem
-- **Model accuracy & skepticism:** low early model confidence (~50%) and fragmented scoring attribution created friction with internal QA and BPO vendor teams.
-- **Scorecard granularity gap:** the legacy scorecard had only 30 basic attributes and missed compliance nuances and local practices.
-- **Audit blind spots:** manual evaluation was capped at a 2% sample, leaving 98% of interactions unmonitored and feedback delayed.
+### The situation
+Regional built an AI model to auto-score agent chats. In Vietnam it matched our QA specialists only ~50% of the time, BPOs feared unfair bonus cuts, and manual QA covered just 2% of chats.
 
-### Delivery
-Rolled out AI auto-scoring with a more granular scorecard, cutting manual QA effort, expanding audit coverage and catching agent errors more reliably.
+### My role
+Regional owned the model; I owned the Vietnam rollout and every local decision, from scorecard design to each go/no-go call. Coordinated 3 BPO vendors (450+ agents) and 6+ stakeholder teams, from BI to Operations.
 
-### Stakeholders
-Regional Developers & Product Managers, Local QA Leads, BPO Operations & BPO QA teams
+### What I did
+- Rebuilt the local scorecard with QA leads (30 → 65 attributes).
+- Ran a validation loop: AI vs. manual scores each cycle, gaps fed back to regional devs.
+- Staged the rollout with A/B control groups and a fallback plan.
+- Won BPO buy-in with a scoring handbook and penalty-free pilots.
 
-### Key responsibilities
-- **Scorecard overhaul (+117%):** expanded the VN Auto QA scorecard from 30 to 65 granular attributes with Regional Devs, PMs and Local QA.
-- **Closed-loop calibration:** built a sampling validation framework (AI vs. manual dual-check) and ran continuous feedback loops.
-- **Experiment design & safeguards:** set up A/B control groups, automated case assignment, agent bucketisation rules and a contingency plan.
-- **Change management:** wrote a transition handbook addressing BPO concerns on bonus scoring and fairness.
+### Result
+Model confidence ~50% → [[95%]]; audit coverage [[15x]] across [[270+ agents]]; 60% grayscale reached with zero downtime.
 
-### Business impact
-- [[95% model confidence]] (from ~50%), on par with calibrated senior QA specialists.
-- [[15x audit coverage]], laying the baseline for removing manual QA audits at full adoption.
-- [[270+ agents]] under objective, automated, real-time quality governance.
-
-### Challenges & lessons
-- **BPO buy-in:** clear evaluation criteria in the handbook, plus excluding pilot cohorts from early penalties, turned vendor resistance into support.
-- **Hybrid system constraints:** dynamic case routing kept automated and manual queues running side by side with zero downtime during testing.
+### What I learned
+Accuracy comes from iteration: the model only reached 95% after many rounds of calibration. And cutting effort starts with building the right foundation, not rushing to automate.
 
 
 ## Premium Agent Bucketisation & Incentive Restructuring
 period: 09/2025 – 03/2026
-scope: PMO – End-to-end project management
-problem: Premium agents carried a heavier cognitive load but were judged under a one-size-fits-all evaluation model.
-impact: [[100% coverage]] across [[450+ agents]]; fairness disputes eliminated; differentiated rewards in place.
+scope: Project Lead · End to end
+impact: New evaluation and reward model for 450+ agents
+metric: 450+ | agents on the new model
+metric: 100% | rollout across BPO sites
 
-### Problem
-- **Service vs. workload trade-off:** priority routing for Platinum/SVIP sellers improved CX but overloaded the assigned agents.
-- **Flawed evaluation:** agents handling high-complexity cases were still judged under the same bucketisation framework as everyone else.
-- **Frontline friction:** unbalanced metrics led to unfair penalties, lower incentives and turnover risk across BPO sites.
+### The situation
+Agents serving Platinum and SVIP sellers took on the hardest cases, yet were scored on the same targets as everyone else. Their performance numbers dropped, their bonuses shrank, and complaints grew across BPO sites.
 
-### Delivery
-Redesigned the performance evaluation and incentive model for agents serving Platinum and SVIP sellers, and rolled it out to every BPO site.
+### My role
+My manager assigned me the project after these complaints surfaced. I led it end to end, from model design to rollout, for 400+ FTE agents across all BPO vendors, working with the Performance, Planning & Cost and QA teams.
 
-### Stakeholders
-Workforce Management (WFM), Local CS Operations, BPO Leadership & Site Managers, Regional PMs
+### What I did
+- Set separate metric baselines for Premium and standard queues.
+- Designed a mobility path: top agents move up; struggling Premium agents rotate back with coaching.
+- Built differentiated rewards with WFM to match the heavier workload.
+- Set buffer thresholds so standard queues stayed stable as top agents moved up.
 
-### Key responsibilities
-- **Segregated baselines:** set separate metric baselines and bucketisation criteria for Premium and Non-Premium queues.
-- **Agent mobility framework:** defined objective rules for top standard agents to move up to Premium, with coached rotation back for those who struggled.
-- **Differentiated rewards:** worked with WFM to introduce compensation that reflects the higher cognitive load.
+### Result
+New model live for [[450+ agents]] across all BPO sites; Platinum/SVIP service standards held.
 
-### Business impact
-- [[100% rollout]] across [[450+ agents]].
-- [[Zero]] fairness or incentive disputes across all BPO sites after launch.
-- Platinum/SVIP resolution standards protected without destabilizing standard queues.
-
-### Challenges & lessons
-- **Stigma management:** framed moving back to standard queues as upskilling and coaching, not demotion, which protected morale.
-- **Capacity balancing:** set buffer thresholds with WFM so standard-queue service levels held as top agents moved up.
+### What I learned
+Agents aren't just numbers to control. Good governance pairs the stick with the carrot: clear quality rules and real motivation, working in both directions.
 
 
-## Chatbot Performance Improvement
+## Chatbot Performance Turnaround
 period: 05/2026 – 10/2026
-scope: KPI Owner – Performance management
-problem: 3-month metric decline, lagging Q4 targets, loss of the #1 regional ranking.
-impact: CSAT [[+7.62 pp]] (Q4 target beaten early); DR [[+4.16 pp]]; regional #1 restored.
+scope: KPI Owner · CSAT & DR
+impact: CSAT +7.62 pp, DR +4.16 pp, regional #1 restored
+metric: +7.62 pp | CSAT, Q4 target beaten early
+metric: +4.16 pp | deflection rate
+metric: #1 | regional ranking restored
 
-### Problem
-- **Prolonged downtrend:** 3 consecutive months of decline by May 2026.
-- **Lagging targets:** CSAT and DR trailed Q4 year-end targets by 7.62 pp and 4.17 pp.
-- **Lost regional #1:** intent gaps and resolution mismatches between bot flows and live agents.
+### The situation
+By May 2026, chatbot CSAT and DR had fallen for 3 months straight and no one could pinpoint why. Vietnam had lost its #1 regional ranking, and leadership was pushing hard for a recovery.
 
-### Delivery
-Reversed a 3-month performance decline and returned Vietnam to #1 in the regional benchmark.
+### My role
+I took over as owner of both KPIs and the recovery plan. It was my first time working on chatbots. I worked with regional RCA, Conversational AI Product & Dev, chatbot ops and live CS.
 
-### Stakeholders
-Regional RCA team, Conversational AI Product & Dev, Local Chatbot Operations, Live CS Support
+### What I did
+- Went deep into how each owner had configured their flows, and where their strategies were failing.
+- Split the recovery into 3 phases, each with its own KPI targets and weekly hotfix goals.
+- Fixed the top 20% of failing intents first, which drove 80% of early recovery.
+- Cleaned up the flow: simpler taskbot setup, reworked Shortcuts & Hot Questions, broken "Thumbs Down" path removed.
 
-### Key responsibilities
-- **3-phase recovery strategy:** set phase-specific KPI benchmarks with daily and weekly hotfix targets.
-- **Local Improvement Plan + Regional RCA:** closed resolution gaps between the chatbot and live agents.
-- **Technical optimizations:** streamlined taskbot setup, reconfigured Shortcuts & Hot Questions, and switched off the broken “Thumbs Down” path.
+### Result
+CSAT [[+7.62 pp]], beating the Q4 target ahead of schedule; DR [[+4.16 pp]], within 2.24 pp of Q4; Vietnam back at #1 within 4 months.
 
-### Business impact
-- **CSAT [[+7.62 pp]]** (68.97% → 76.59%): beat the Q3 target by +5.19 pp and the Q4 target by +3.09 pp, ahead of schedule, within 4 months.
-- **Deflection Rate [[+4.16 pp]]** (54.60% → 58.76%): beat the Q3 target by +4.26 pp; now within 2.24 pp of the Q4 target.
-- Surpassed every quarterly benchmark early and regained regional leadership.
-
-### Challenges & lessons
-- **High-traffic triage:** fixing the top 20% most frequent failure intents delivered 80% of the early recovery.
-- **Deflection vs. satisfaction:** deflection has to give real resolutions, not barriers, for CSAT gains to last.
+### What I learned
+A chatbot is not just settings: it carries the strategies of the many people who configure it. To fix the bot, I had to understand those strategies and fix the ones that were wrong.
 
 
 ## SmartKB & Agent Assistant Tool (AAT) Roll-out
 period: 05/2026 – 12/2026
-scope: PMO – Roll-out plan management
-problem: Rollout 1 month behind schedule (18% coverage); fragmented taxonomy across systems.
-impact: Scaled [[18% → 100%]] across 10+ categories; [[~75%]] taxonomy reduction; projected [[~$1.2M/yr]] CS cost saving (Q4 2027).
+scope: Local Project Lead · Regional initiative
+impact: Coverage 18% → 100%; ~75% simpler taxonomy
+metric: 18% → 100% | rollout coverage, 10+ categories
+metric: ~75% | less taxonomy complexity
+metric: 10+ | stakeholder teams aligned on one taxonomy
 
-### Problem
-- **Deployment lag:** local grayscale ran 1 month behind the regional schedule, with only 2 pilot categories (18%).
-- **Taxonomy fragmentation:** regional and local teams kept divergent mapping files with no cross-team visibility.
-- **Hesitation & no telemetry:** operations doubted system stability, and dashboards lacked issue-level tracking.
+### The situation
+Chatbot and live agents ran on separate knowledge and issue systems. A regional program set out to unify them into one portal with a shared taxonomy, so that an AI assistant could use it as a single source of truth to help agents answer customers. Vietnam's rollout was a month behind, with 18% coverage.
 
-### Delivery
-Led the full rollout of SmartKB and AAT across all categories, merging multiple CS knowledge-base systems into one with a single taxonomy.
+### My role
+Regional owned the platform; I owned the Vietnam rollout and every local decision, including the full issue migration and agent adoption. Coordinated 10+ stakeholder teams across business functions, knowledge management, BI, QA and BPO operations.
 
-### Stakeholders
-Regional Developers, Local KMS PICs, BI, Product, Training & QA (TQA), BPO Management, frontline agents
+### What I did
+- Led the mapping of old codes to the new issue set, making sure it was accurate and answered the concerns of 10+ stakeholder teams.
+- Built a new issue tree for each category with the knowledge management team.
+- Reworked reporting formats with BI so dashboards stayed reliable after the switch.
+- Ran the full migration from the old system to the new one with the regional team, tracking every bug to closure.
+- Drove adoption among hesitant agents through fast fixes and an adoption tracker for BPO leads.
 
-### Key responsibilities
-- **Full implementation:** managed milestones, risk safeguards and operational stability across 10+ categories.
-- **Closed-loop feedback:** ran workflows with Regional Devs and KMS PICs to diagnose knowledge gaps, fix bugs and escalate edge cases fast.
-- **Change management:** aligned BI, Product, TQA, BPOM and agents on dashboard metrics, root-cause changes and tool concerns; built the AAT adoption tracking dashboard.
+### Result
+Coverage [[18% → 100%]] across 10+ categories; [[~75%]] less taxonomy complexity; first roadmap milestone complete, with 10+ stakeholder teams aligned on one taxonomy.
 
-### Business impact
-- **Milestone 1 completed:** laid the foundation for an AI-driven post-sales ecosystem.
-- [[~75% taxonomy complexity reduction]] (realized 2026): thousands of chatbot intents and CS root causes unified into one issue set.
-- [[~$1.2M/year]] projected saving (Q4 2027): up to 25% of CS operating cost at full AAT adoption.
-
-### Challenges & lessons
-- **Tool adoption:** fast bug fixes and direct feedback loops with developers moved agents from skepticism to trust.
-- **Taxonomy first:** a unified cross-channel taxonomy has to come before tool adoption, or operations fall out of sync.
+### What I learned
+In a long system change, update everyone regularly through official channels so no one is caught off guard. When people push back, be patient: they are reacting to a change in how they work, not to you.
 
 
 ## SOP Revamp for Seller Appeal Flow
 period: 06/2026 – 12/2026
-scope: PMO – End-to-end project management
-problem: Gaps in pre-appeal handling, heavy manual audit work, inconsistent data across systems.
-impact: [[5 scenarios]] standardized; [[85%]] of manual review effort removed; AI scanning projected to save [[~$445K/yr]] (+300% audit coverage).
+scope: Project Lead · End to end
+impact: 85% less manual review; ~$445K/yr projected saving
+metric: 85% | less manual review effort
+metric: 5 | appeal scenarios standardized
+metric: ~$445K/yr | projected saving from AI scanning
 
-### Problem
-- **Process gaps:** seller fulfillment-metric appeals directly affect merchant trust and compliance, yet pre-appeal handling was weak, evidence was checked by hand and data differed across systems.
-- **High manual effort:** strict 5-sample manual checks created heavy overhead for CS and SPX logistics.
+### The situation
+When sellers appealed penalties caused by small or system errors, resolution depended on manual hand-offs and reviews across teams, so even valid appeals took too long.
 
-### Delivery
-Standardized end-to-end seller appeal logic across 5 new scenarios, removed invalid penalties through auto-exemption, and deployed AI-powered evidence scanning.
+### My role
+I ran the project myself, end to end, from diagnosis to rollout, working with BI, Regional Ops, CS Ops, SPX Logistics and QC.
 
-### Stakeholders
-Business Intelligence (BI), Regional Operations, CS Operations, SPX Logistics Operations, Quality Control (QC)
+### What I did
+- Used AI to analyze seller conversations and pinpoint their main pain points.
+- Mapped the seller journey first, then used AI to break the SOP into process flows and find where to automate.
+- Standardized appeal logic across 5 new scenarios, with auto-exemption to remove invalid penalties upfront.
+- Built a tracking tool with BI and deployed AI evidence scanning to replace manual checks.
 
-### Key responsibilities
-- **Journey optimization:** set up auto-exemption tracking to remove invalid penalties upfront.
-- **Automated review pipeline:** built a tracking tool with BI to replace repetitive manual review.
-- **AI evidence verification:** deployed automated scanning to replace manual 5-sample checks.
+### Result
+[[85%]] of manual review effort removed; 5 scenarios standardized across chatbot and agent channels; AI scanning projected to save [[~$445K/yr]] with +300% audit coverage.
 
-### Business impact
-- **5 scenarios standardized** (realized 2026) across both chatbot and agent channels.
-- [[85% of manual review effort removed]] (realized 2026) through the BI tracking tool.
-- [[~$445K/year]] projected saving (Q1 2027): +300% audit coverage and review time halved across CS and SPX.
-
-### Challenges & lessons
-- **Evidence consistency:** aligning CS and SPX definitions was essential before AI could parse evidence reliably.
-- **Fix upstream:** removing invalid penalties at the source returns far more than optimizing appeal handling downstream.
+### What I learned
+Start from the user's journey, not the process. Every fix should answer one question: how does this solve the user's problem?
