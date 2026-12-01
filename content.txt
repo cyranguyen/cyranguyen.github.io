@@ -13,35 +13,31 @@
   • Save (Commit changes) → the website updates in about 1 minute.
 -->
 
-name: Nguyen Kim Nga
-headline: Improvement PMO · Operational Excellence | Process Optimization | AI & Automation Governance
-summary: Project lead driving end-to-end rollouts across regional tech, local operations and BPO vendors, with a focus on measurable cost, quality and customer-experience impact. Building toward project management and business strategy.
-email: 
-linkedin: 
-highlight: 5 | improvement projects led
-highlight: 450+ | agents covered by new governance models
-highlight: +7.62 pp | Sellerbot CSAT turnaround
-highlight: ~75% | taxonomy complexity reduced
+name: Nguyen Dao Kim Nga
+headline: Improvement PMO · Process Optimization | AI & Automation
+summary: Project lead who drives end-to-end rollouts across regional tech, local operations and BPO vendors, turning AI and process change into measurable gains in cost, quality and customer experience. Growing toward project management and business strategy.
+email: nguyendaokimnga.work@gmail.com
+linkedin: https://www.linkedin.com/in/nguyendaokimnga/
+highlight: 450+ | agents moved onto new governance models
+highlight: +7.62 pp | CSAT lift in a chatbot KPI turnaround
+highlight: ~75% | reduction in knowledge-base taxonomy complexity
 updated: Dec 2026
 footer: Figures marked “projected” are forward-looking estimates; all others are realized.
 
 
 ## QA Auto Scoring Implementation
-period: 07/2025 – 03/2026
-scope: PMO – Roll-out Plan Management (initial setup to 60% grayscale)
-problem: Initial model inaccuracy (~50%), heavy BPO skepticism, 2% audit sampling limit.
-impact: [[95% model confidence]]; audit sample expanded 15x ([[2% → 30%]]); governed [[270+ agents]].
-
-### Overview
-Deployment of AI-powered QA Auto Scoring for Vietnam CS, rolled out from initial setup to 60% grayscale (9 months).
+period: 06/2025 – 05/2026
+scope: PMO – Roll-out plan management (initial setup to 60% grayscale)
+problem: Low early model accuracy (~50%), strong BPO skepticism, audit sampling capped at 2%.
+impact: [[95% model confidence]]; audit sample expanded [[15x]]; [[270+ agents]] under automated QA.
 
 ### Problem
-- **Model inaccuracy & skepticism:** low early model confidence (~50%) and fragmented scoring attribution created friction with internal QA and BPO vendor teams.
-- **Scorecard granularity gap:** legacy scorecard had only 30 basic attributes, missing compliance nuances and local practices.
-- **Audit blind spots:** manual evaluation capped at a 2% sample, leaving 98% of interactions unmonitored with delayed feedback.
+- **Model accuracy & skepticism:** low early model confidence (~50%) and fragmented scoring attribution created friction with internal QA and BPO vendor teams.
+- **Scorecard granularity gap:** the legacy scorecard had only 30 basic attributes and missed compliance nuances and local practices.
+- **Audit blind spots:** manual evaluation was capped at a 2% sample, leaving 98% of interactions unmonitored and feedback delayed.
 
-### Role
-Local Project Manager / PMO Lead (end-to-end execution lead). Secured regional leadership approval and executed the VN rollout to 60% grayscale with zero operational downtime.
+### Delivery
+Rolled out AI auto-scoring with a more granular scorecard, cutting manual QA effort, expanding audit coverage and catching agent errors more reliably.
 
 ### Stakeholders
 Regional Developers & Product Managers, Local QA Leads, BPO Operations & BPO QA teams
@@ -49,173 +45,141 @@ Regional Developers & Product Managers, Local QA Leads, BPO Operations & BPO QA 
 ### Key responsibilities
 - **Scorecard overhaul (+117%):** expanded the VN Auto QA scorecard from 30 to 65 granular attributes with Regional Devs, PMs and Local QA.
 - **Closed-loop calibration:** built a sampling validation framework (AI vs. manual dual-check) and ran continuous feedback loops.
-- **Experiment design & safeguards:** A/B control groups, automated case assignment, agent bucketisation rules and a contingency plan.
-- **Change management:** authored a transition handbook addressing BPO concerns on bonus scoring and fairness.
+- **Experiment design & safeguards:** set up A/B control groups, automated case assignment, agent bucketisation rules and a contingency plan.
+- **Change management:** wrote a transition handbook addressing BPO concerns on bonus scoring and fairness.
 
 ### Business impact
-- [[95% model confidence]] (from ~50%), matching calibrated senior QA benchmarks.
-- [[15x audit coverage]] (2% → 30%), baseline toward eliminating manual QA audits at full adoption.
+- [[95% model confidence]] (from ~50%), on par with calibrated senior QA specialists.
+- [[15x audit coverage]], laying the baseline for removing manual QA audits at full adoption.
 - [[270+ agents]] under objective, automated, real-time quality governance.
 
-### Skills applied
-- **Hard:** AI model calibration, scorecard logic design, A/B testing & pilot architecture, sampling stratification, risk mitigation planning.
-- **Soft:** multi-tier stakeholder alignment (regional tech vs. local ops vs. BPO), change management, conflict resolution.
-
 ### Challenges & lessons
-- **BPO buy-in:** clear evaluation criteria in the handbook and excluding pilot cohorts from early penalties overcame vendor resistance.
-- **Hybrid system constraints:** dynamic case routing split automated and manual queues with zero downtime during testing.
+- **BPO buy-in:** clear evaluation criteria in the handbook, plus excluding pilot cohorts from early penalties, turned vendor resistance into support.
+- **Hybrid system constraints:** dynamic case routing kept automated and manual queues running side by side with zero downtime during testing.
 
 
 ## Premium Agent Bucketisation & Incentive Restructuring
 period: 09/2025 – 03/2026
 scope: PMO – End-to-end project management
-problem: Excessive cognitive load on Premium agents under a one-size-fits-all evaluation model.
-impact: [[100% coverage]] across [[450+ agents]]; zero frontline fairness friction; differentiated rewards implemented.
-
-### Overview
-Redesign of the performance evaluation and incentive model for agents serving Platinum and SVIP sellers (7 months).
+problem: Premium agents carried a heavier cognitive load but were judged under a one-size-fits-all evaluation model.
+impact: [[100% coverage]] across [[450+ agents]]; fairness disputes eliminated; differentiated rewards in place.
 
 ### Problem
-- **Service vs. workload trade-off:** specialized routing for Platinum/SVIP sellers improved CX but overloaded assigned agents.
-- **Flawed evaluation:** high-complexity agents were still judged under a one-size-fits-all bucketisation framework.
+- **Service vs. workload trade-off:** priority routing for Platinum/SVIP sellers improved CX but overloaded the assigned agents.
+- **Flawed evaluation:** agents handling high-complexity cases were still judged under the same bucketisation framework as everyone else.
 - **Frontline friction:** unbalanced metrics led to unfair penalties, lower incentives and turnover risk across BPO sites.
 
-### Role
-PMO Lead (end-to-end). Designed, aligned and rolled out the new governance model to 100% coverage.
+### Delivery
+Redesigned the performance evaluation and incentive model for agents serving Platinum and SVIP sellers, and rolled it out to every BPO site.
 
 ### Stakeholders
 Workforce Management (WFM), Local CS Operations, BPO Leadership & Site Managers, Regional PMs
 
 ### Key responsibilities
-- **Segregated baselines:** separate metric baselines and bucketisation criteria for Premium vs. Non-Premium queues.
-- **Agent mobility framework:** objective rules for top standard agents to graduate to Premium, and coached rotation back for struggling agents.
-- **Differentiated rewards:** with WFM, introduced compensation that reflects higher cognitive load.
+- **Segregated baselines:** set separate metric baselines and bucketisation criteria for Premium and Non-Premium queues.
+- **Agent mobility framework:** defined objective rules for top standard agents to move up to Premium, with coached rotation back for those who struggled.
+- **Differentiated rewards:** worked with WFM to introduce compensation that reflects the higher cognitive load.
 
 ### Business impact
 - [[100% rollout]] across [[450+ agents]].
-- [[Zero]] fairness friction and incentive disputes across all BPO sites.
-- VIP/Platinum resolution standards preserved without destabilizing standard queues.
-
-### Skills applied
-- **Hard:** performance governance design, metric baseline modeling, capacity & mobility architecture, incentive modeling.
-- **Soft:** frontline empathy, executive negotiation, cross-functional alignment, policy advocacy.
+- [[Zero]] fairness or incentive disputes across all BPO sites after launch.
+- Platinum/SVIP resolution standards protected without destabilizing standard queues.
 
 ### Challenges & lessons
-- **Stigma management:** reframed downward reassignment as upskilling and coaching, protecting morale.
-- **Capacity balancing:** set buffer thresholds with WFM so standard-queue service levels held when top agents moved up.
+- **Stigma management:** framed moving back to standard queues as upskilling and coaching, not demotion, which protected morale.
+- **Capacity balancing:** set buffer thresholds with WFM so standard-queue service levels held as top agents moved up.
 
 
-## Seller Chatbot Performance Turnaround
+## Chatbot Performance Improvement
 period: 05/2026 – 10/2026
 scope: KPI Owner – Performance management
-problem: 3-month metric decline, lagging Q4 targets, loss of #1 regional ranking.
-impact: CSAT [[+7.62 pp]] (68.97% → 76.59%, beat Q4 target early); DR [[+4.16 pp]]; regional #1 restored.
-
-### Overview
-Turnaround of Vietnam Sellerbot CSAT and Deflection Rate after a sustained decline (6 months).
+problem: 3-month metric decline, lagging Q4 targets, loss of the #1 regional ranking.
+impact: CSAT [[+7.62 pp]] (Q4 target beaten early); DR [[+4.16 pp]]; regional #1 restored.
 
 ### Problem
 - **Prolonged downtrend:** 3 consecutive months of decline by May 2026.
-- **Lagging targets:** DR and CSAT trailed Q4 year-end targets by 4.17 pp and 7.62 pp.
-- **Lost regional #1:** intent gaps and resolution discrepancies between bot flows and live agents.
+- **Lagging targets:** CSAT and DR trailed Q4 year-end targets by 7.62 pp and 4.17 pp.
+- **Lost regional #1:** intent gaps and resolution mismatches between bot flows and live agents.
 
-### Role
-KPI Owner & Performance Manager with full metric accountability. Reversed the decline, beat quarterly benchmarks ahead of schedule and restored VN's top regional ranking.
+### Delivery
+Reversed a 3-month performance decline and returned Vietnam to #1 in the regional benchmark.
 
 ### Stakeholders
 Regional RCA team, Conversational AI Product & Dev, Local Chatbot Operations, Live CS Support
 
 ### Key responsibilities
-- **3-phase recovery strategy** with phase-specific KPI benchmarks and daily/weekly hotfix targets.
-- **Local Improvement Plan + Regional RCA:** closed resolution gaps between chatbot and agents.
-- **Technical optimizations:** streamlined taskbot setup, reconfigured Shortcuts & Hot Questions, deactivated the broken “Thumbs Down” path.
+- **3-phase recovery strategy:** set phase-specific KPI benchmarks with daily and weekly hotfix targets.
+- **Local Improvement Plan + Regional RCA:** closed resolution gaps between the chatbot and live agents.
+- **Technical optimizations:** streamlined taskbot setup, reconfigured Shortcuts & Hot Questions, and switched off the broken “Thumbs Down” path.
 
 ### Business impact
-- **CSAT [[+7.62 pp]]** (68.97% → 76.59%): beat Q3 target by +5.19 pp and Q4 target ahead of time by +3.09 pp within 4 months.
-- **Deflection Rate [[+4.16 pp]]** (54.60% → 58.76%): beat Q3 target by +4.26 pp; within 2.24 pp of Q4 target.
-- Surpassed all quarterly benchmarks early and regained regional leadership.
-
-### Skills applied
-- **Hard:** conversational flow optimization, root-cause analysis, funnel diagnostics, KPI tracking & dashboard governance.
-- **Soft:** metric ownership, high-cadence crisis management, regional stakeholder negotiation.
+- **CSAT [[+7.62 pp]]** (68.97% → 76.59%): beat the Q3 target by +5.19 pp and the Q4 target by +3.09 pp, ahead of schedule, within 4 months.
+- **Deflection Rate [[+4.16 pp]]** (54.60% → 58.76%): beat the Q3 target by +4.26 pp; now within 2.24 pp of the Q4 target.
+- Surpassed every quarterly benchmark early and regained regional leadership.
 
 ### Challenges & lessons
-- **High-traffic triage:** fixing the top 20% high-frequency failure intents drove 80% of immediate recovery.
-- **Deflection vs. satisfaction:** deflection must deliver real resolutions, not barriers, for CSAT to recover sustainably.
+- **High-traffic triage:** fixing the top 20% most frequent failure intents delivered 80% of the early recovery.
+- **Deflection vs. satisfaction:** deflection has to give real resolutions, not barriers, for CSAT gains to last.
 
 
 ## SmartKB & Agent Assistant Tool (AAT) Roll-out
-period: 05/2026 – 10/2026
-scope: PMO – Roll-out Plan Management
-problem: Grayscale 1 month behind (18% coverage); fragmented taxonomy (~1,500 intents & ~525 RCs).
-impact: Scaled [[18% → 100%]] across 11 categories; [[~75%]] taxonomy reduction; projected [[~$1.2M/yr]] CS cost saving (Q4 2027).
-
-### Overview
-Rollout of SmartKB and the Agent Assistant Tool across all CS categories – Milestone 1 of the 3-phase “Future CS” roadmap (6 months).
+period: 05/2026 – 12/2026
+scope: PMO – Roll-out plan management
+problem: Rollout 1 month behind schedule (18% coverage); fragmented taxonomy across systems.
+impact: Scaled [[18% → 100%]] across 10+ categories; [[~75%]] taxonomy reduction; projected [[~$1.2M/yr]] CS cost saving (Q4 2027).
 
 ### Problem
-- **Deployment lag:** local grayscale 1 month behind regional schedule, only 2 pilot categories (18%).
-- **Taxonomy fragmentation:** divergent regional/local mapping files and no cross-team visibility (~1,500 intents & ~525 CS root causes).
-- **Hesitation & no telemetry:** concerns over stability; dashboards lacked issue-level tracking.
+- **Deployment lag:** local grayscale ran 1 month behind the regional schedule, with only 2 pilot categories (18%).
+- **Taxonomy fragmentation:** regional and local teams kept divergent mapping files with no cross-team visibility.
+- **Hesitation & no telemetry:** operations doubted system stability, and dashboards lacked issue-level tracking.
 
-### Role
-PMO Lead (roll-out plan management). Led full implementation from 18% to 100% across all 11 categories.
+### Delivery
+Led the full rollout of SmartKB and AAT across all categories, merging multiple CS knowledge-base systems into one with a single taxonomy.
 
 ### Stakeholders
 Regional Developers, Local KMS PICs, BI, Product, Training & QA (TQA), BPO Management, frontline agents
 
 ### Key responsibilities
-- **Full implementation:** managed milestones, risk safeguards and operational stability across 11 categories.
-- **Closed-loop feedback:** workflows with Regional Devs and KMS PICs to diagnose knowledge gaps, fix bugs and escalate edge cases fast.
-- **Change management:** aligned BI, Product, TQA, BPOM and agents on dashboard metrics, RC changes and tool concerns; built the AAT adoption tracking dashboard.
+- **Full implementation:** managed milestones, risk safeguards and operational stability across 10+ categories.
+- **Closed-loop feedback:** ran workflows with Regional Devs and KMS PICs to diagnose knowledge gaps, fix bugs and escalate edge cases fast.
+- **Change management:** aligned BI, Product, TQA, BPOM and agents on dashboard metrics, root-cause changes and tool concerns; built the AAT adoption tracking dashboard.
 
 ### Business impact
-- **Milestone 1 completed** – foundation for an AI-driven post-sales ecosystem.
-- [[~75% taxonomy complexity reduction]] (realized 2026): ~1,500 intents & ~525 RCs unified into ~500 issues.
-- [[~$1.2M/year]] projected saving (Q4 2027): up to 25% CS operating cost at full AAT adoption.
-
-### Skills applied
-- **Hard:** knowledge-base architecture, taxonomy governance, telemetry dashboard scoping, roadmap governance.
-- **Soft:** cross-departmental change management, operational enablement, vendor relationship management.
+- **Milestone 1 completed:** laid the foundation for an AI-driven post-sales ecosystem.
+- [[~75% taxonomy complexity reduction]] (realized 2026): thousands of chatbot intents and CS root causes unified into one issue set.
+- [[~$1.2M/year]] projected saving (Q4 2027): up to 25% of CS operating cost at full AAT adoption.
 
 ### Challenges & lessons
-- **Tool adoption:** rapid bug fixes and direct developer feedback loops moved agents from skepticism to trust.
-- **Taxonomy first:** a unified cross-channel taxonomy must precede tool adoption to avoid misalignment.
+- **Tool adoption:** fast bug fixes and direct feedback loops with developers moved agents from skepticism to trust.
+- **Taxonomy first:** a unified cross-channel taxonomy has to come before tool adoption, or operations fall out of sync.
 
 
 ## SOP Revamp for Seller Appeal Flow
-period: 06/2026 – 09/2026
+period: 06/2026 – 12/2026
 scope: PMO – End-to-end project management
-problem: Pre-appeal handling gaps, manual audit overhead, cross-system data inconsistency.
-impact: 5 scenarios standardized (~71.3K bot & ~43.1K agent vol/mo); [[85%]] review effort cut (~$13.3K/yr); AI scanning projected [[~$445.3K/yr]] (+300% audit coverage).
-
-### Overview
-End-to-end SOP revamp for seller fulfillment-metric appeals, a sensitive process tied to merchant trust and compliance (4 months).
+problem: Gaps in pre-appeal handling, heavy manual audit work, inconsistent data across systems.
+impact: [[5 scenarios]] standardized; [[85%]] of manual review effort removed; AI scanning projected to save [[~$445K/yr]] (+300% audit coverage).
 
 ### Problem
-- **Process gaps:** weak pre-appeal handling, manual evidence verification and inconsistent data across systems.
+- **Process gaps:** seller fulfillment-metric appeals directly affect merchant trust and compliance, yet pre-appeal handling was weak, evidence was checked by hand and data differed across systems.
 - **High manual effort:** strict 5-sample manual checks created heavy overhead for CS and SPX logistics.
 
-### Role
-PMO Lead (end-to-end). Standardized appeal logic across 5 new scenarios, removed invalid penalties via auto-exemption and deployed AI evidence scanning.
+### Delivery
+Standardized end-to-end seller appeal logic across 5 new scenarios, removed invalid penalties through auto-exemption, and deployed AI-powered evidence scanning.
 
 ### Stakeholders
-Business Intelligence (BI), Regional Operations, CS Operations, SPX Logistics Operations
+Business Intelligence (BI), Regional Operations, CS Operations, SPX Logistics Operations, Quality Control (QC)
 
 ### Key responsibilities
-- **Journey optimization:** auto-exemption tracking to remove invalid penalties upfront.
+- **Journey optimization:** set up auto-exemption tracking to remove invalid penalties upfront.
 - **Automated review pipeline:** built a tracking tool with BI to replace repetitive manual review.
 - **AI evidence verification:** deployed automated scanning to replace manual 5-sample checks.
 
 ### Business impact
-- **5 scenarios standardized** (realized 2026), covering ~71.3K chatbot and ~43.1K agent tickets/month.
-- [[85% manual review effort eliminated]] (realized 2026), saving ~$13,279/year.
-- [[~$445,345/year]] projected saving (Q1 2027): +300% audit coverage, review time halved across CS (~$74.5K) and SPX (~$370.9K).
-
-### Skills applied
-- **Hard:** process mapping, automated tracker architecture, rule-based logic standardization, AI verification scoping.
-- **Soft:** cross-entity negotiation (CS vs. SPX), policy refinement, operational governance.
+- **5 scenarios standardized** (realized 2026) across both chatbot and agent channels.
+- [[85% of manual review effort removed]] (realized 2026) through the BI tracking tool.
+- [[~$445K/year]] projected saving (Q1 2027): +300% audit coverage and review time halved across CS and SPX.
 
 ### Challenges & lessons
-- **Evidence consistency:** aligning CS and SPX definitions was essential for trustworthy AI parsing.
-- **Fix upstream:** removing invalid penalties at source yields far higher ROI than optimizing downstream appeals.
+- **Evidence consistency:** aligning CS and SPX definitions was essential before AI could parse evidence reliably.
+- **Fix upstream:** removing invalid penalties at the source returns far more than optimizing appeal handling downstream.
