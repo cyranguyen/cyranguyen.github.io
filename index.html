@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyen Kim Nga – Project Portfolio</title>
+<meta name="description" content="Project portfolio of Nguyen Kim Nga – Improvement PMO: operational excellence, process optimization, AI & automation governance.">
+<meta property="og:title" content="Nguyen Kim Nga – Project Portfolio">
+<meta property="og:description" content="Improvement PMO · Operational Excellence | Process Optimization | AI & Automation Governance">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Design only – you never need to edit this file. All text lives in content.txt */
+:root{color-scheme:light;--bg:#fff;--ink:#1b2433;--mute:#5b6678;--navy:#1e3a5f;--blue:#1f6fd1;--line:#dde3ea;--head:#f1f4f8;--label:#f8fafc;--band:#1e3a5f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.hero{background:var(--band);color:#fff}
+.in{max-width:1040px;margin:0 auto;padding-inline:max(4vw,16px)}
+.hero .in{padding-block:clamp(36px,6vw,72px) 0}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:0 0 10px;font-weight:700;letter-spacing:-.01em}
+.tag{margin:0;color:#c9d7ea;font-size:16px;max-width:70ch}
+.goal{margin:16px 0 0;max-width:68ch;color:#eef3fa}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.links a,.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;font:500 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.links a{background:#fff;color:var(--navy)}
+.links a.ghost,.btn{background:transparent;color:#fff;border:1px solid #6f8db3}
+.links a:hover,.btn:hover{filter:brightness(1.1)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:1px;background:#3a5a82;margin-top:clamp(28px,4vw,44px);border-top:1px solid #3a5a82}
+.stat{background:var(--band);padding:18px 18px 22px 0}
+.stat b{display:block;font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:700;color:#fff}
+.stat span{color:#c9d7ea;font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:8px;overflow-x:auto;padding-block:12px}
+nav a{flex:none;color:var(--navy);text-decoration:none;font-size:13px;font-weight:500;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+nav a:hover,nav a:focus-visible{border-color:var(--blue);color:var(--blue);outline:none}
+main{padding-bottom:64px}
+h2{font-size:22px;margin:44px 0 14px;color:var(--navy)}
+.bar{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-left:4px solid var(--navy);padding:4px 0 4px 12px;margin:48px 0 12px}
+.bar h3{margin:0;font-size:19px;color:var(--navy);font-weight:700}
+.bar span{color:var(--blue);font-weight:600;font-size:14px;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:14px;border:1px solid var(--line)}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+thead th{background:var(--head);color:var(--navy);font-weight:600}
+.dt td:first-child{width:190px;font-weight:600;color:var(--navy);background:var(--label)}
+td ul{margin:0;padding-left:16px}td li+li{margin-top:4px}td p{margin:0}td p+p{margin-top:6px}
+b,strong{font-weight:600}.m{color:var(--blue);font-weight:600}
+.sum td:first-child{font-weight:600;color:var(--navy)}
+.sum a{color:inherit;text-decoration:none}.sum a:hover{color:var(--blue)}
+.when{white-space:nowrap}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding-block:18px 40px}
+.err{background:#fff4f4;border:1px solid #f1c1c1;padding:14px;border-radius:8px;margin-top:24px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.links,.btn{display:none}.hero{background:#fff;color:var(--ink)}.tag,.goal,.stat span{color:var(--mute)}.stat,.stats{background:#fff}.stat b{color:var(--navy)}.bar,tr{break-inside:avoid}}
+@media(max-width:600px){table{font-size:13px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+ .stack td{display:flow-root;border:0;padding:3px 0 3px 7.5em}
+ .stack td::before{content:attr(data-l);float:left;width:7em;margin-left:-7.5em;font-weight:600;color:var(--navy)}
+ .stack td:empty{display:none}
+ .dt tr{display:grid}.dt td{border:0;border-bottom:1px solid var(--line)}.dt td:first-child{width:auto;border-bottom:0;padding-bottom:2px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <h1 id="name">Project Portfolio</h1>
+    <p class="tag" id="headline"></p>
+    <p class="goal" id="summary-text"></p>
+    <div class="links" id="links"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<nav aria-label="Sections"><div class="in" id="nav"></div></nav>
+<main class="in">
+  <h2 id="summary">Executive summary &amp; portfolio overview</h2>
+  <table class="sum stack">
+    <thead><tr><th>Project</th><th>Scope &amp; ownership</th><th>Period</th><th>Key problem &amp; strategic driver</th><th>Primary measurable impact</th></tr></thead>
+    <tbody id="sumBody"></tbody>
+  </table>
+  <div id="projects"></div>
+</main>
+<footer><div class="in" id="footer"></div></footer>
+
+<script>
+{
+const esc = s => String(s == null ? '' : s)
+  .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(.+?)\]\]/g,'<span class="m">$1</span>');
+const slug = (s,i) => 'p' + (i+1) + '-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
+const short = s => String(s).split(/ (?:&|for|Implementation|Roll-out|Turnaround|Deployment)\b/)[0];
+
+function parse(md){
+  md = md.replace(/<!--[\s\S]*?-->/g,'');
+  const profile = {highlight:[]}, projects = [];
+  let proj = null, row = null;
+  for (const raw of md.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (line.startsWith('## ')) { proj = {name: line.slice(3).trim(), rows: []}; projects.push(proj); row = null; continue; }
+    if (line.startsWith('### ') && proj) { row = {label: line.slice(4).trim(), items: []}; proj.rows.push(row); continue; }
+    if (!line) continue;
+    if (row) { row.items.push(line); continue; }
+    const kv = line.match(/^([A-Za-z ]+?)\s*:\s*(.*)$/);
+    if (!kv) continue;
+    const k = kv[1].toLowerCase().trim(), v = kv[2].trim();
+    if (proj) proj[k] = v;
+    else if (k === 'highlight') profile.highlight.push(v);
+    else profile[k] = v;
+  }
+  return {profile, projects: projects.filter(p => String(p.show || 'yes').toLowerCase() !== 'no')};
+}
+
+function cell(items){
+  let html = '', list = [];
+  const flush = () => { if (list.length) { html += '<ul>' + list.map(l => '<li>' + fmt(l) + '</li>').join('') + '</ul>'; list = []; } };
+  for (const it of items) {
+    if (/^[-•*]\s+/.test(it)) list.push(it.replace(/^[-•*]\s+/,''));
+    else { flush(); html += '<p>' + fmt(it) + '</p>'; }
+  }
+  flush();
+  return html;
+}
+
+function render({profile:P, projects}){
+  if (P.name) { document.getElementById('name').textContent = P.name; document.title = P.name + ' – Project Portfolio'; }
+  document.getElementById('headline').textContent = P.headline || '';
+  document.getElementById('summary-text').textContent = P.summary || '';
+
+  const links = [];
+  if (P.email) links.push('<a href="mailto:' + esc(P.email) + '">' + esc(P.email) + '</a>');
+  if (P.linkedin) links.push('<a class="ghost" href="' + esc(/^https?:/.test(P.linkedin) ? P.linkedin : 'https://' + P.linkedin) + '" target="_blank" rel="noopener">LinkedIn</a>');
+  links.push('<button type="button" class="btn" id="pdf">Save as PDF</button>');
+  document.getElementById('links').innerHTML = links.join('');
+  document.getElementById('pdf').addEventListener('click', () => { try { window.print(); } catch (e) {} });
+
+  document.getElementById('stats').innerHTML = P.highlight.map(h => {
+    const [num, ...rest] = h.split('|');
+    return '<div class="stat"><b>' + esc(num.trim()) + '</b><span>' + esc(rest.join('|').trim()) + '</span></div>';
+  }).join('');
+  if (!P.highlight.length) document.getElementById('stats').remove();
+
+  document.getElementById('nav').innerHTML = '<a href="#summary">Summary</a>' +
+    projects.map((p,i) => '<a href="#' + slug(p.name,i) + '">' + (i+1) + '. ' + esc(short(p.name)) + '</a>').join('');
+
+  document.getElementById('sumBody').innerHTML = projects.map((p,i) =>
+    '<tr><td data-l="Project"><a href="#' + slug(p.name,i) + '">' + (i+1) + '. ' + esc(p.name) + '</a></td>' +
+    '<td data-l="Scope">' + fmt(p.scope) + '</td><td data-l="Period" class="when">' + esc(p.period) + '</td>' +
+    '<td data-l="Problem">' + fmt(p.problem) + '</td><td data-l="Impact">' + fmt(p.impact) + '</td></tr>').join('');
+
+  document.getElementById('projects').innerHTML = projects.map((p,i) =>
+    '<section id="' + slug(p.name,i) + '"><div class="bar"><h3>' + (i+1) + '. ' + esc(p.name) + '</h3><span>' + esc(p.period || '') + '</span></div>' +
+    '<table class="dt"><thead><tr><th>Category</th><th>Details</th></tr></thead><tbody>' +
+    p.rows.filter(r => r.items.length).map(r => '<tr><td>' + esc(r.label) + '</td><td>' + cell(r.items) + '</td></tr>').join('') +
+    '</tbody></table></section>').join('');
+
+  document.getElementById('footer').textContent =
+    (P.updated ? 'Last updated: ' + P.updated : '') + (P.footer ? (P.updated ? ' · ' : '') + P.footer : '');
+}
+
+fetch('content.txt', {cache: 'no-cache'})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(t => render(parse(t)))
+  .catch(() => {
+    document.getElementById('projects').innerHTML =
+      '<div class="err">Could not load <b>content.txt</b>. Make sure it is uploaded next to index.html.</div>';
+  });
+}
+</script>
+</body>
+</html>
