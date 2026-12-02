@@ -19,7 +19,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.in{max-width:1120px;margin:0 auto;padding-inline:max(5vw,20px)}
+.in{max-width:1400px;margin:0 auto;padding-inline:max(4vw,20px)}
 
 /* top bar */
 .top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
@@ -33,7 +33,7 @@ a{color:inherit}
 .hero{padding-block:clamp(32px,4.5vw,56px) clamp(56px,8vw,96px)}
 h1{font:500 clamp(44px,6.4vw,72px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
 .headline{margin:0 0 20px;color:var(--accent);font-weight:500;font-size:19px}
-.summary{margin:28px 0 0;max-width:660px;font-size:clamp(20px,2vw,23px);line-height:1.55;color:#2d3138}
+.summary{margin:28px 0 0;max-width:860px;font-size:clamp(20px,2vw,23px);line-height:1.55;color:#2d3138}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:500 17px var(--sans);text-decoration:none;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff;transition:transform .15s,background .15s}
 .btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
@@ -63,7 +63,7 @@ h2{font:500 clamp(32px,4.2vw,44px)/1.08 var(--serif);letter-spacing:-.02em;margi
 .ov-go{color:var(--mute);transition:transform .15s}.overview a:hover .ov-go{transform:translateX(4px);color:var(--accent)}
 
 /* project */
-.project{display:grid;grid-template-columns:320px minmax(0,1fr);gap:clamp(40px,6vw,96px);padding-block:clamp(64px,9vw,112px);border-top:1px solid var(--line)}
+.project{display:grid;grid-template-columns:minmax(280px,360px) minmax(0,1fr);gap:clamp(40px,5vw,96px);padding-block:clamp(64px,9vw,112px);border-top:1px solid var(--line)}
 .side{align-self:start;position:sticky;top:92px}
 .p-meta{font-size:16px;color:var(--mute);margin:0 0 14px}
 .p-title{font:500 clamp(30px,3.4vw,38px)/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 20px;text-wrap:balance}
@@ -72,7 +72,7 @@ h2{font:500 clamp(32px,4.2vw,44px)/1.08 var(--serif);letter-spacing:-.02em;margi
 .metrics li{padding:18px 0;border-top:1px solid var(--line)}
 .metrics b{display:block;font:500 34px/1.1 var(--serif);letter-spacing:-.015em;color:var(--ink)}
 .metrics span{display:block;margin-top:4px;font-size:16px;line-height:1.4;color:var(--mute)}
-.story{display:grid;gap:44px;max-width:680px}
+.story{display:grid;gap:44px;max-width:920px}
 .blk h4{margin:0 0 12px;font:600 23px/1.25 var(--sans);color:var(--ink)}
 .blk p{margin:0}.blk p+p{margin-top:12px}
 .blk ul{margin:0;padding:0;list-style:none}
@@ -81,6 +81,13 @@ h2{font:500 clamp(32px,4.2vw,44px)/1.08 var(--serif);letter-spacing:-.02em;margi
 .blk.lesson{border-left:2px solid var(--accent);padding-left:24px}
 .blk.lesson p{font-size:20px;line-height:1.6;color:#2d3138}
 b,strong{font-weight:600}.m{color:var(--accent);font-weight:600}
+
+/* photo */
+.photo{padding-block:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
+.photo figure{margin:0}
+.photo img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:16px}
+.photo figcaption{margin-top:16px;color:var(--mute);font-size:17px}
+.photo h2{margin-bottom:28px}
 
 /* footer */
 footer{background:var(--ink);color:#fff;margin-top:24px}
@@ -129,6 +136,8 @@ footer .actions .btn.alt{background:transparent;color:#fff;border-color:#4a4f58}
 </section>
 
 <div class="in" id="projects"></div>
+
+<section class="photo in" id="photo" hidden><h2 id="photoTitle">Beyond the projects</h2><figure><img id="photoImg" alt="" loading="lazy"><figcaption id="photoCap"></figcaption></figure></section>
 
 <footer id="contact">
   <div class="in">
@@ -215,6 +224,14 @@ function render({profile:P, projects}){
       p.rows.filter(r => r.items.length).map(r =>
         '<div class="blk' + (/learn|lesson/i.test(r.label) ? ' lesson' : '') + '"><h4>' + esc(r.label) + '</h4>' + body(r.items) + '</div>').join('') +
       '</div></article>').join('');
+
+  if (P.photo) {
+    const sec = document.getElementById('photo'), img = document.getElementById('photoImg');
+    img.src = P.photo; img.alt = P['photo caption'] || 'Team photo';
+    if (P['photo title']) document.getElementById('photoTitle').textContent = P['photo title'];
+    document.getElementById('photoCap').textContent = P['photo caption'] || '';
+    sec.hidden = false;
+  }
 
   document.getElementById('fine').textContent = (P.footer || '') + (P.updated ? ' Last updated ' + P.updated + '.' : '');
 
