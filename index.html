@@ -1,254 +1,171 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nguyen Dao Kim Nga – Project Portfolio</title>
-<meta name="description" content="Project portfolio of Nguyen Dao Kim Nga – Improvement PMO: process optimization, AI & automation.">
-<meta property="og:title" content="Nguyen Dao Kim Nga – Project Portfolio">
-<meta property="og:description" content="Improvement PMO · Process Optimization | AI & Automation">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
-<style>
-/* Design only – you never need to edit this file. All text lives in content.txt */
-:root{color-scheme:light;--bg:#fff;--ink:#15171b;--mute:#666c76;--line:#e7e9ed;--soft:#f6f7f9;--accent:#2445c4;
-  --serif:Newsreader,"Source Serif 4",Georgia,serif;--sans:Newsreader,"Source Serif 4",Georgia,serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.in{max-width:1400px;margin:0 auto;padding-inline:max(4vw,20px)}
+<!--
+  ============================================================
+  HOW TO EDIT THIS FILE (this is the ONLY file you need to edit)
+  ============================================================
+  • Profile lines at the top:   key: value
+      highlight: big numbers under your name   →  highlight: NUMBER | label
+      avatar: your profile photo file (shown round, next to your name)
+      photo: image file name uploaded next to index.html (delete the line to hide the photo)
+  • Each project starts with:   ## Project name
+      period:   dates shown on the project
+      scope:    your role, short (shown as a tag and in the overview)
+      impact:   ONE short line, shown in the overview list
+      metric:   big numbers beside the story (add 2–3)  →  metric: NUMBER | label
+      show: no  → hides the project
+  • Each story block starts with: ### Heading
+      then text. Lines starting with "- " become bullets.
+      A heading containing "learn" is styled as a quote.
+  • Formatting:  **bold**    [[blue highlighted text]]
+  • To add a project: copy a whole "## ..." block, paste it, change the text. Order here = order on the site.
+  • Save (Commit changes) → the website updates in about 1 minute.
+-->
 
-/* top bar */
-.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
-.top.scrolled{border-color:var(--line)}
-.top .in{display:flex;justify-content:space-between;align-items:center;height:60px;gap:16px}
-.brand{font:600 19px/1 var(--sans);text-decoration:none;white-space:nowrap}
-.top nav{display:flex;gap:28px;font-size:17px;color:var(--mute)}
-.top nav a{text-decoration:none}.top nav a:hover{color:var(--ink)}
+name: Nguyen Dao Kim Nga
+headline: Improvement PMO · Process Optimization | AI & Automation
+summary: I lead automation projects that start from the user's problem, not just the process. Next, I want to bring that hands-on delivery and user empathy to the commercial side, shaping business strategy at scale.
+email: nguyendaokimnga.work@gmail.com
+linkedin: https://www.linkedin.com/in/nguyendaokimnga/
+highlight: 450+ | agents moved onto new governance models
+highlight: +7.62 pp | CSAT lift in a chatbot KPI turnaround
+highlight: ~75% | reduction in knowledge-base taxonomy complexity
+updated: Dec 2026
+avatar: profile.jpg
+photo: team.jpg
+photo title: Beyond the projects
+photo caption: Celebrating a team championship with my colleagues.
+footer: Figures marked “projected” are forward-looking estimates; all others are realized.
 
-/* hero */
-.hero{padding-block:clamp(32px,4.5vw,56px) clamp(56px,8vw,96px)}
-h1{font:500 clamp(44px,6.4vw,72px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
-.headline{margin:0 0 20px;color:var(--accent);font-weight:500;font-size:19px}
-.summary{margin:28px 0 0;max-width:860px;font-size:clamp(20px,2vw,23px);line-height:1.55;color:#2d3138}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:500 17px var(--sans);text-decoration:none;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff;transition:transform .15s,background .15s}
-.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
-.btn.ghost{background:transparent;color:var(--mute);border-color:transparent;padding-inline:8px}
-.btn:hover{transform:translateY(-1px)}.btn.alt:hover{border-color:var(--ink)}.btn.ghost:hover{color:var(--ink)}
-.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));margin-top:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
-.stat{padding:28px 28px 0 0}
-.stat+.stat{padding-left:28px;border-left:1px solid var(--line)}
-.stat b{display:block;font:500 clamp(34px,4.2vw,46px)/1.05 var(--serif);letter-spacing:-.02em;white-space:nowrap}
-.stat span{display:block;margin-top:10px;color:var(--mute);font-size:17px;line-height:1.4;max-width:24ch}
 
-/* section heads */
-.sec{padding-block:clamp(64px,9vw,112px)}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:36px}
-h2{font:500 clamp(32px,4.2vw,44px)/1.08 var(--serif);letter-spacing:-.02em;margin:0}
-.sec-head p{margin:0;color:var(--mute);font-size:17px}
+## QA Auto Scoring Implementation
+period: 06/2025 – 05/2026
+scope: Local Project Lead · Regional initiative
+impact: Model confidence ~50% → 95%; audit coverage 15x
+metric: 95% | model confidence, up from ~50%
+metric: 15x | audit coverage
+metric: 270+ | agents on automated QA
 
-/* overview list */
-.overview{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.overview a{display:grid;grid-template-columns:minmax(0,1.3fr) 170px minmax(0,1.2fr) 24px;gap:28px;align-items:baseline;padding:26px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .15s,padding .15s}
-.overview a:hover{background:var(--soft);padding-inline:14px}
-.ov-name{font:500 22px/1.25 var(--serif);letter-spacing:-.01em}
-.ov-role{display:block;font:400 16px var(--sans);color:var(--mute);margin-top:6px}
-.ov-when{font-size:16px;color:var(--mute);white-space:nowrap}
-.ov-impact{font-size:17px;line-height:1.5}
-.ov-go{color:var(--mute);transition:transform .15s}.overview a:hover .ov-go{transform:translateX(4px);color:var(--accent)}
+### The situation
+Regional built an AI model to auto-score agent chats. In Vietnam it matched our QA specialists only ~50% of the time, BPOs feared unfair bonus cuts, and manual QA covered just 2% of chats.
 
-/* project */
-.project{display:grid;grid-template-columns:minmax(280px,360px) minmax(0,1fr);gap:clamp(40px,5vw,96px);padding-block:clamp(64px,9vw,112px);border-top:1px solid var(--line)}
-.side{align-self:start;position:sticky;top:92px}
-.p-meta{font-size:16px;color:var(--mute);margin:0 0 14px}
-.p-title{font:500 clamp(30px,3.4vw,38px)/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 20px;text-wrap:balance}
-.chip{display:inline-block;font:500 15px var(--sans);color:var(--accent);background:#eef1fc;border-radius:999px;padding:6px 14px}
-.metrics{list-style:none;margin:36px 0 0;padding:0}
-.metrics li{padding:18px 0;border-top:1px solid var(--line)}
-.metrics b{display:block;font:500 34px/1.1 var(--serif);letter-spacing:-.015em;color:var(--ink)}
-.metrics span{display:block;margin-top:4px;font-size:16px;line-height:1.4;color:var(--mute)}
-.story{display:grid;gap:44px;max-width:920px}
-.blk h4{margin:0 0 12px;font:600 23px/1.25 var(--sans);color:var(--ink)}
-.blk p{margin:0}.blk p+p{margin-top:12px}
-.blk ul{margin:0;padding:0;list-style:none}
-.blk li{position:relative;padding-left:24px}.blk li+li{margin-top:12px}
-.blk li::before{content:"";position:absolute;left:4px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.blk.lesson{border-left:2px solid var(--accent);padding-left:24px}
-.blk.lesson p{font-size:20px;line-height:1.6;color:#2d3138}
-b,strong{font-weight:600}.m{color:var(--accent);font-weight:600}
+### My role
+Regional owned the model; I owned the Vietnam rollout and every local decision, from scorecard design to each go/no-go call. Coordinated 3 BPO vendors (450+ agents) and 6+ stakeholder teams, from BI to Operations.
 
-/* photo */
-.photo{padding-block:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
-.photo figure{margin:0}
-.photo img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:16px}
-.photo figcaption{margin-top:16px;color:var(--mute);font-size:17px}
-.photo h2{margin-bottom:28px}
+### What I did
+- Rebuilt the local scorecard with QA leads (30 → 65 attributes).
+- Ran a validation loop: AI vs. manual scores each cycle, gaps fed back to regional devs.
+- Staged the rollout with A/B control groups and a fallback plan.
+- Won BPO buy-in with a scoring handbook and penalty-free pilots.
 
-/* footer */
-footer{background:var(--ink);color:#fff;margin-top:24px}
-footer .in{padding-block:clamp(48px,7vw,80px) 36px}
-footer h2{color:#fff;max-width:16ch}
-footer .actions .btn{background:#fff;color:var(--ink);border-color:#fff}
-footer .actions .btn.alt{background:transparent;color:#fff;border-color:#4a4f58}
-.fine{margin-top:56px;padding-top:24px;border-top:1px solid #2e323a;color:#a3a8b1;font-size:15px}
-.err{background:#fff4f4;border:1px solid #f1c1c1;padding:14px;border-radius:8px}
+### Result
+Model confidence ~50% → [[95%]]; audit coverage [[15x]] across [[270+ agents]]; 60% grayscale reached with zero downtime.
 
-/* motion */
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+### What I learned
+Accuracy comes from iteration: the model only reached 95% after many rounds of calibration. And cutting effort starts with building the right foundation, not rushing to automate.
 
-/* responsive */
-@media(max-width:860px){
-  .project{grid-template-columns:minmax(0,1fr)}.side{position:static}
-  .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 20px}
-  .overview a{grid-template-columns:minmax(0,1fr) 24px;gap:6px 16px}
-  .ov-when{grid-column:1;grid-row:2}.ov-impact{grid-column:1;grid-row:3}.ov-go{grid-column:2;grid-row:1}
-}
-@media(max-width:600px){.top nav{display:none}.stat+.stat{border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:24px}.stat{padding-right:0}}
-@media print{.top,.actions,.ov-go{display:none}.reveal{opacity:1;transform:none}.side{position:static}.project{break-inside:avoid-page}footer{background:#fff;color:var(--ink)}footer h2{color:var(--ink)}.fine{color:var(--mute)}}
-</style>
-</head>
-<body>
-<header class="top" id="top">
-  <div class="in">
-    <a class="brand" href="#" id="brand">Portfolio</a>
-    <nav aria-label="Sections"><a href="#overview">Overview</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-  </div>
-</header>
 
-<section class="hero in">
-  <p class="headline" id="headline"></p>
-  <h1 id="name"></h1>
-  <p class="summary" id="summary-text"></p>
-  <div class="actions" id="actions"></div>
-  <div class="stats" id="stats"></div>
-</section>
+## Premium Agent Bucketisation & Incentive Restructuring
+period: 09/2025 – 03/2026
+scope: Project Lead · End to end
+impact: New evaluation and reward model for 450+ agents
+metric: 450+ | agents on the new model
+metric: 100% | rollout across BPO sites
 
-<section class="sec in" id="overview">
-  <div class="sec-head"><h2>Selected projects</h2><p id="count"></p></div>
-  <ul class="overview" id="ov"></ul>
-</section>
+### The situation
+Agents serving Platinum and SVIP sellers took on the hardest cases, yet were scored on the same targets as everyone else. Their performance numbers dropped, their bonuses shrank, and complaints grew across BPO sites.
 
-<div class="in" id="projects"></div>
+### My role
+My manager assigned me the project after these complaints surfaced. I led it end to end, from model design to rollout, for 400+ FTE agents across all BPO vendors, working with the Performance, Planning & Cost and QA teams.
 
-<section class="photo in" id="photo" hidden><h2 id="photoTitle">Beyond the projects</h2><figure><img id="photoImg" alt="" loading="lazy"><figcaption id="photoCap"></figcaption></figure></section>
+### What I did
+- Set separate metric baselines for Premium and standard queues.
+- Designed a mobility path: top agents move up; struggling Premium agents rotate back with coaching.
+- Built differentiated rewards with WFM to match the heavier workload.
+- Set buffer thresholds so standard queues stayed stable as top agents moved up.
 
-<footer id="contact">
-  <div class="in">
-    <h2>Let’s talk about your next project.</h2>
-    <div class="actions" id="actions2"></div>
-    <div class="fine" id="fine"></div>
-  </div>
-</footer>
+### Result
+New model live for [[450+ agents]] across all BPO sites; Platinum/SVIP service standards held.
 
-<script>
-{
-const esc = s => String(s == null ? '' : s)
-  .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
-const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(.+?)\]\]/g,'<span class="m">$1</span>');
-const slug = (s,i) => 'p' + (i+1) + '-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
-const split = v => { const [a,...b] = String(v).split('|'); return [a.trim(), b.join('|').trim()]; };
+### What I learned
+Agents aren't just numbers to control. Good governance pairs the stick with the carrot: clear quality rules and real motivation, working in both directions.
 
-function parse(md){
-  md = md.replace(/<!--[\s\S]*?-->/g,'');
-  const profile = {highlight:[]}, projects = [];
-  let proj = null, row = null;
-  for (const raw of md.split(/\r?\n/)) {
-    const line = raw.trim();
-    if (line.startsWith('## ')) { proj = {name: line.slice(3).trim(), rows: [], metric: []}; projects.push(proj); row = null; continue; }
-    if (line.startsWith('### ') && proj) { row = {label: line.slice(4).trim(), items: []}; proj.rows.push(row); continue; }
-    if (!line) continue;
-    if (row) { row.items.push(line); continue; }
-    const kv = line.match(/^([A-Za-z ]+?)\s*:\s*(.*)$/);
-    if (!kv) continue;
-    const k = kv[1].toLowerCase().trim(), v = kv[2].trim();
-    if (proj) { if (k === 'metric') proj.metric.push(v); else proj[k] = v; }
-    else if (k === 'highlight') profile.highlight.push(v);
-    else profile[k] = v;
-  }
-  return {profile, projects: projects.filter(p => String(p.show || 'yes').toLowerCase() !== 'no')};
-}
 
-function body(items){
-  let html = '', list = [];
-  const flush = () => { if (list.length) { html += '<ul>' + list.map(l => '<li>' + fmt(l) + '</li>').join('') + '</ul>'; list = []; } };
-  for (const it of items) {
-    if (/^[-•*]\s+/.test(it)) list.push(it.replace(/^[-•*]\s+/,''));
-    else { flush(); html += '<p>' + fmt(it) + '</p>'; }
-  }
-  flush();
-  return html;
-}
+## Chatbot Performance Turnaround
+period: 05/2026 – 10/2026
+scope: KPI Owner · CSAT & DR
+impact: CSAT +7.62 pp, DR +4.16 pp, regional #1 restored
+metric: +7.62 pp | CSAT, Q4 target beaten early
+metric: +4.16 pp | deflection rate
+metric: #1 | regional ranking restored
 
-function contactButtons(P){
-  const b = [];
-  if (P.email) b.push('<a class="btn" href="mailto:' + esc(P.email) + '">' + esc(P.email) + '</a>');
-  if (P.linkedin) b.push('<a class="btn alt" href="' + esc(/^https?:/.test(P.linkedin) ? P.linkedin : 'https://' + P.linkedin) + '" target="_blank" rel="noopener">LinkedIn ↗</a>');
-  return b;
-}
+### The situation
+By May 2026, chatbot CSAT and DR had fallen for 3 months straight and no one could pinpoint why. Vietnam had lost its #1 regional ranking, and leadership was pushing hard for a recovery.
 
-function render({profile:P, projects}){
-  const name = P.name || 'Project Portfolio';
-  document.title = name + ' – Project Portfolio';
-  document.getElementById('name').textContent = name;
-  document.getElementById('brand').textContent = name;
-  document.getElementById('headline').textContent = P.headline || '';
-  document.getElementById('summary-text').textContent = P.summary || '';
+### My role
+I took over as owner of both KPIs and the recovery plan. It was my first time working on chatbots. I worked with regional RCA, Conversational AI Product & Dev, chatbot ops and live CS.
 
-  const btns = contactButtons(P);
-  document.getElementById('actions').innerHTML = btns.join('') + '<button type="button" class="btn ghost" id="pdf">Save as PDF</button>';
-  document.getElementById('actions2').innerHTML = btns.join('');
-  document.getElementById('pdf').addEventListener('click', () => { try { window.print(); } catch (e) {} });
+### What I did
+- Went deep into how each owner had configured their flows, and where their strategies were failing.
+- Split the recovery into 3 phases, each with its own KPI targets and weekly hotfix goals.
+- Fixed the top 20% of failing intents first, which drove 80% of early recovery.
+- Cleaned up the flow: simpler taskbot setup, reworked Shortcuts & Hot Questions, broken "Thumbs Down" path removed.
 
-  const st = document.getElementById('stats');
-  if (P.highlight.length) st.innerHTML = P.highlight.map(h => { const [n,l] = split(h); return '<div class="stat"><b>' + esc(n) + '</b><span>' + esc(l) + '</span></div>'; }).join('');
-  else st.remove();
+### Result
+CSAT [[+7.62 pp]], beating the Q4 target ahead of schedule; DR [[+4.16 pp]], within 2.24 pp of Q4; Vietnam back at #1 within 4 months.
 
-  document.getElementById('count').textContent = projects.length + ' projects · ' + (P.updated ? 'updated ' + P.updated : '');
-  document.getElementById('ov').innerHTML = projects.map((p,i) =>
-    '<li><a href="#' + slug(p.name,i) + '"><span><span class="ov-name">' + esc(p.name) + '</span><span class="ov-role">' + esc(p.scope || '') + '</span></span>' +
-    '<span class="ov-when">' + esc(p.period || '') + '</span><span class="ov-impact">' + fmt(p.impact || '') + '</span><span class="ov-go" aria-hidden="true">→</span></a></li>').join('');
+### What I learned
+A chatbot is not just settings: it carries the strategies of the many people who configure it. To fix the bot, I had to understand those strategies and fix the ones that were wrong.
 
-  document.getElementById('projects').innerHTML = projects.map((p,i) =>
-    '<article class="project reveal" id="' + slug(p.name,i) + '">' +
-      '<div class="side"><p class="p-meta">Project ' + (i+1) + ' · ' + esc(p.period || '') + '</p>' +
-      '<h3 class="p-title">' + esc(p.name) + '</h3>' + (p.scope ? '<span class="chip">' + esc(p.scope) + '</span>' : '') +
-      (p.metric.length ? '<ul class="metrics">' + p.metric.map(m => { const [n,l] = split(m); return '<li><b>' + esc(n) + '</b><span>' + esc(l) + '</span></li>'; }).join('') + '</ul>' : '') +
-      '</div><div class="story">' +
-      p.rows.filter(r => r.items.length).map(r =>
-        '<div class="blk' + (/learn|lesson/i.test(r.label) ? ' lesson' : '') + '"><h4>' + esc(r.label) + '</h4>' + body(r.items) + '</div>').join('') +
-      '</div></article>').join('');
 
-  if (P.photo) {
-    const sec = document.getElementById('photo'), img = document.getElementById('photoImg');
-    img.src = P.photo; img.alt = P['photo caption'] || 'Team photo';
-    if (P['photo title']) document.getElementById('photoTitle').textContent = P['photo title'];
-    document.getElementById('photoCap').textContent = P['photo caption'] || '';
-    sec.hidden = false;
-  }
+## SmartKB & Agent Assistant Tool (AAT) Roll-out
+period: 05/2026 – 12/2026
+scope: Local Project Lead · Regional initiative
+impact: Coverage 18% → 100%; ~75% simpler taxonomy
+metric: 18% → 100% | rollout coverage, 10+ categories
+metric: ~75% | less taxonomy complexity
+metric: 10+ | stakeholder teams aligned on one taxonomy
 
-  document.getElementById('fine').textContent = (P.footer || '') + (P.updated ? ' Last updated ' + P.updated + '.' : '');
+### The situation
+Chatbot and live agents ran on separate knowledge and issue systems. A regional program set out to unify them into one portal with a shared taxonomy, so that an AI assistant could use it as a single source of truth to help agents answer customers. Vietnam's rollout was a month behind, with 18% coverage.
 
-  try {
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold: .08});
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-  } catch (e) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('on')); }
-}
+### My role
+Regional owned the platform; I owned the Vietnam rollout and every local decision, including the full issue migration and agent adoption. Coordinated 10+ stakeholder teams across business functions, knowledge management, BI, QA and BPO operations.
 
-const bar = document.getElementById('top');
-addEventListener('scroll', () => bar.classList.toggle('scrolled', scrollY > 8), {passive: true});
+### What I did
+- Led the mapping of old codes to the new issue set, making sure it was accurate and answered the concerns of 10+ stakeholder teams.
+- Built a new issue tree for each category with the knowledge management team.
+- Reworked reporting formats with BI so dashboards stayed reliable after the switch.
+- Ran the full migration from the old system to the new one with the regional team, tracking every bug to closure.
+- Drove adoption among hesitant agents through fast fixes and an adoption tracker for BPO leads.
 
-fetch('content.txt', {cache: 'no-cache'})
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
-  .then(t => render(parse(t)))
-  .catch(() => { document.getElementById('projects').innerHTML = '<div class="err">Could not load <b>content.txt</b>. Make sure it is uploaded next to index.html.</div>'; });
-}
-</script>
-</body>
-</html>
+### Result
+Coverage [[18% → 100%]] across 10+ categories; [[~75%]] less taxonomy complexity; first roadmap milestone complete, with 10+ stakeholder teams aligned on one taxonomy.
+
+### What I learned
+In a long system change, update everyone regularly through official channels so no one is caught off guard. When people push back, be patient: they are reacting to a change in how they work, not to you.
+
+
+## SOP Revamp for Seller Appeal Flow
+period: 06/2026 – 12/2026
+scope: Project Lead · End to end
+impact: 85% less manual review; ~$445K/yr projected saving
+metric: 85% | less manual review effort
+metric: 5 | appeal scenarios standardized
+metric: ~$445K/yr | projected saving from AI scanning
+
+### The situation
+When sellers appealed penalties caused by small or system errors, resolution depended on manual hand-offs and reviews across teams, so even valid appeals took too long.
+
+### My role
+I ran the project myself, end to end, from diagnosis to rollout, working with BI, Regional Ops, CS Ops, SPX Logistics and QC.
+
+### What I did
+- Used AI to analyze seller conversations and pinpoint their main pain points.
+- Mapped the seller journey first, then used AI to break the SOP into process flows and find where to automate.
+- Standardized appeal logic across 5 new scenarios, with auto-exemption to remove invalid penalties upfront.
+- Built a tracking tool with BI and deployed AI evidence scanning to replace manual checks.
+
+### Result
+[[85%]] of manual review effort removed; 5 scenarios standardized across chatbot and agent channels; AI scanning projected to save [[~$445K/yr]] with +300% audit coverage.
+
+### What I learned
+Start from the user's journey, not the process. Every fix should answer one question: how does this solve the user's problem?
