@@ -231,7 +231,7 @@ function render({profile:P, projects, side}){
   document.getElementById('headline').textContent = P.headline || '';
   document.getElementById('summary-text').textContent = P.summary || '';
 
-  if (P.avatar) { const a = document.getElementById('avatar'); a.src = P.avatar; a.alt = 'Portrait of ' + name; a.hidden = false; }
+  if (P.avatar) { const a = document.getElementById('avatar'); a.onerror = () => { a.hidden = true; }; a.src = P.avatar; a.alt = 'Portrait of ' + name; a.hidden = false; }
 
   const btns = contactButtons(P);
   document.getElementById('actions').innerHTML = btns.join('') + '<button type="button" class="btn ghost" id="pdf">Save as PDF</button>';
@@ -272,7 +272,7 @@ function render({profile:P, projects, side}){
 
   if (P.photo) {
     const sec = document.getElementById('photo'), img = document.getElementById('photoImg');
-    img.src = P.photo; img.alt = P['photo caption'] || 'Team photo';
+    img.onerror = () => { sec.hidden = true; }; img.src = P.photo; img.alt = P['photo caption'] || 'Team photo';
     if (P['photo title']) document.getElementById('photoTitle').textContent = P['photo title'];
     document.getElementById('photoCap').textContent = P['photo caption'] || '';
     sec.hidden = false;
