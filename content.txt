@@ -31,7 +31,6 @@ highlight: 450+ | agents moved onto new governance models
 highlight: +7.62 pp | CSAT lift in a chatbot KPI turnaround
 highlight: ~75% | reduction in knowledge-base taxonomy complexity
 updated: Dec 2026
-avatar: profile.jpg
 photo: team.jpg
 photo title: Beyond the projects
 photo caption: Celebrating a team championship with my colleagues.
