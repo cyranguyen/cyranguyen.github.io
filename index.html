@@ -87,6 +87,18 @@ h2{font:500 clamp(32px,4.2vw,44px)/1.08 var(--serif);letter-spacing:-.02em;margi
 .blk.lesson p{font-size:20px;line-height:1.6;color:#2d3138}
 b,strong{font-weight:600}.m{color:var(--accent);font-weight:600}
 
+/* side projects */
+.side{border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:24px}
+.card{border:1px solid var(--line);border-radius:18px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:20px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:#cfd4dc;box-shadow:0 10px 30px -18px rgba(20,23,27,.25)}
+.card h3{margin:0;font:500 26px/1.2 var(--serif);letter-spacing:-.01em}
+.card-meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:12px}
+.card-meta .status{font-size:15px;color:var(--mute)}
+.card-meta .status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#1f9d6a;margin-right:8px;vertical-align:1px}
+.card .blk h4{font-size:18px;margin-bottom:6px}
+.card .blk{font-size:17px}
+
 /* photo */
 .photo{padding-block:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
 .photo figure{margin:0}
@@ -123,7 +135,7 @@ footer .actions .btn.alt{background:transparent;color:#fff;border-color:#4a4f58}
 <header class="top" id="top">
   <div class="in">
     <a class="brand" href="#" id="brand">Portfolio</a>
-    <nav aria-label="Sections"><a href="#overview">Overview</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Sections"><a href="#overview">Overview</a><a href="#projects">Projects</a><a href="#side" id="sideLink" hidden>Side projects</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
@@ -147,6 +159,11 @@ footer .actions .btn.alt{background:transparent;color:#fff;border-color:#4a4f58}
 
 <div class="in" id="projects"></div>
 
+<section class="sec in side" id="side" hidden>
+  <div class="sec-head"><h2 id="sideTitle">Side projects</h2><p id="sideNote"></p></div>
+  <div class="cards" id="cards"></div>
+</section>
+
 <section class="photo in" id="photo" hidden><h2 id="photoTitle">Beyond the projects</h2><figure><img id="photoImg" alt="" loading="lazy"><figcaption id="photoCap"></figcaption></figure></section>
 
 <footer id="contact">
@@ -167,11 +184,13 @@ const split = v => { const [a,...b] = String(v).split('|'); return [a.trim(), b.
 
 function parse(md){
   md = md.replace(/<!--[\s\S]*?-->/g,'');
-  const profile = {highlight:[]}, projects = [];
+  const profile = {highlight:[]}, projects = [], side = [];
+  let inSide = false;
   let proj = null, row = null;
   for (const raw of md.split(/\r?\n/)) {
     const line = raw.trim();
-    if (line.startsWith('## ')) { proj = {name: line.slice(3).trim(), rows: [], metric: []}; projects.push(proj); row = null; continue; }
+    if (/^# (?!#)/.test(line)) { inSide = true; profile.sideTitle = line.slice(2).trim(); proj = null; row = null; continue; }
+    if (line.startsWith('## ')) { proj = {name: line.slice(3).trim(), rows: [], metric: []}; (inSide ? side : projects).push(proj); row = null; continue; }
     if (line.startsWith('### ') && proj) { row = {label: line.slice(4).trim(), items: []}; proj.rows.push(row); continue; }
     if (!line) continue;
     if (row) { row.items.push(line); continue; }
@@ -182,7 +201,8 @@ function parse(md){
     else if (k === 'highlight') profile.highlight.push(v);
     else profile[k] = v;
   }
-  return {profile, projects: projects.filter(p => String(p.show || 'yes').toLowerCase() !== 'no')};
+  const vis = p => String(p.show || 'yes').toLowerCase() !== 'no';
+  return {profile, projects: projects.filter(vis), side: side.filter(vis)};
 }
 
 function body(items){
@@ -203,7 +223,7 @@ function contactButtons(P){
   return b;
 }
 
-function render({profile:P, projects}){
+function render({profile:P, projects, side}){
   const name = P.name || 'Project Portfolio';
   document.title = name + ' – Project Portfolio';
   document.getElementById('name').textContent = name;
@@ -236,6 +256,19 @@ function render({profile:P, projects}){
       p.rows.filter(r => r.items.length).map(r =>
         '<div class="blk' + (/learn|lesson/i.test(r.label) ? ' lesson' : '') + '"><h4>' + esc(r.label) + '</h4>' + body(r.items) + '</div>').join('') +
       '</div></article>').join('');
+
+  if (side && side.length) {
+    document.getElementById('side').hidden = false;
+    document.getElementById('sideLink').hidden = false;
+    if (P.sideTitle) document.getElementById('sideTitle').textContent = P.sideTitle;
+    document.getElementById('sideNote').textContent = P['side note'] || '';
+    document.getElementById('cards').innerHTML = side.map(p =>
+      '<article class="card reveal"><div><h3>' + esc(p.name) + '</h3><div class="card-meta">' +
+      (p.scope ? '<span class="chip">' + esc(p.scope) + '</span>' : '') +
+      (p.status ? '<span class="status">' + esc(p.status) + '</span>' : '') + '</div></div>' +
+      p.rows.filter(r => r.items.length).map(r => '<div class="blk"><h4>' + esc(r.label) + '</h4>' + body(r.items) + '</div>').join('') +
+      '</article>').join('');
+  }
 
   if (P.photo) {
     const sec = document.getElementById('photo'), img = document.getElementById('photoImg');
